@@ -1,0 +1,39 @@
+.admin{--ink:#2b2a33;--paper:#fcfbf9;--pink:#f4dcde;--mint:#e1ebe4;--butter:#f6eed9;--lilac:#e8e4f1;--line:#e9e6e2;background:var(--paper);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans Variable",system-ui,sans-serif;min-height:100vh}
+.admin *{box-sizing:border-box}
+.admin h1,.admin h2,.admin h3{font-weight:600;line-height:1.2;margin:.4em 0}
+.admin h1{font-size:2rem}.admin h2{font-size:1.4rem}.admin h3{font-size:1.1rem}
+.admin a{color:inherit}
+.admin button,.admin input,.admin textarea,.admin select{font:inherit;color:inherit}
+.admin button{cursor:pointer}.admin button:disabled{cursor:not-allowed;opacity:.5}
+.admin .wrap{width:min(1080px,100% - 32px);margin-inline:auto;padding-block:20px}
+.admin .narrow{width:min(560px,100% - 32px)}
+.admin .row{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.admin .between{justify-content:space-between}
+.admin .small{font-size:.86rem}
+.admin .top{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
+.admin .top .wrap{padding-block:10px}
+.admin .logo{font-size:1.5rem;font-weight:700}
+.admin .logo span{font-size:.75rem;margin-left:6px}
+.admin .btn{display:inline-block;background:var(--ink);color:#fff;border:1px solid var(--ink);border-radius:8px;padding:10px 22px;font-weight:600}
+.admin .btn.ghost{background:transparent;color:var(--ink)}
+.admin .small-btn{padding:6px 16px;font-size:.9rem}
+.admin .link{background:none;border:0;text-decoration:underline}
+.admin .panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;margin-block:16px}
+.admin .form{display:grid;gap:14px}
+.admin .form label,.admin .variant label{display:grid;gap:4px;font-weight:600;font-size:.9rem}
+.admin input:not([type=checkbox],[type=color],[type=file]),.admin textarea{width:100%;background:#fff;border:1px solid #cfcac4;border-radius:8px;padding:9px 11px;font-weight:400}
+.admin .choice{display:flex!important;gap:8px;align-items:center}
+.admin .alert{background:var(--butter);padding:10px 14px;border-radius:8px}
+.admin .tabs a{padding:4px 14px;border-radius:999px;text-transform:capitalize;text-decoration:none}.admin .tabs a.on{background:var(--pink)}
+.admin .scroll{overflow-x:auto}
+.admin table{width:100%;border-collapse:collapse;background:#fff;margin-block:16px}
+.admin th,.admin td{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+.admin .notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-block:24px}
+.admin .notes>div{padding:14px 20px;border-radius:12px;background:var(--mint)}
+.admin .notes>div:nth-child(2){background:var(--butter)}.admin .notes>div:nth-child(3){background:var(--lilac)}.admin .notes>div:nth-child(4){background:var(--pink)}
+.admin .notes h3{font-size:1.5rem;margin:0}.admin .notes p{margin:0}
+.admin summary{font-weight:600;font-size:1.2rem;cursor:pointer;margin-bottom:12px}
+.admin .variant{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;align-items:end;padding-block:14px;border-bottom:1px solid var(--line)}
+.admin .variant .wide{grid-column:1/-1}
+.admin .variant input[type=color]{width:100%;height:42px}
+.admin .msg{border:1px solid var(--line);border-radius:12px;padding:16px;background:#fff;margin-block:12px}

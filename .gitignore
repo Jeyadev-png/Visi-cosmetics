@@ -1,0 +1,11 @@
+node_modules
+.next
+.env
+.env.*
+!.env.example
+.neon
+neon.ts
+.DS_Store
+*.log
+*.zip
+.vercel
